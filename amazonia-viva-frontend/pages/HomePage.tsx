@@ -7,6 +7,8 @@ import { useProyectos } from '../hooks/useProyectos';
 import Skeleton from '../components/ui/Skeleton';
 import Card from '../components/ui/Card';
 import Logo from '../components/layout/Logo';
+import HomeBackgrounds from '../components/effects/HomeBackgrounds';
+import FallingLeaves from '../components/effects/FallingLeaves';
 
 const HOME_PANEL_TITLE_CLASS = 'text-2xl sm:text-3xl md:text-4xl font-bold font-serif text-carbon dark:text-beige-arena mt-1 mb-3';
 
@@ -126,14 +128,10 @@ const HomePage: React.FC = () => {
         ref={scrollContainerRef} 
         className="snap-container"
       >
+        <HomeBackgrounds containerRef={scrollContainerRef} />
+        <FallingLeaves />
         {/* Act I: Image Hero */}
-        <section ref={heroRef} className="snap-section relative w-full flex flex-col items-center justify-center text-center text-white overflow-hidden bg-noche-selva">
-          <div
-            className="absolute inset-0 w-full h-full z-0 bg-cover bg-center bg-no-repeat filter blur-[6px] saturate-90 brightness-[0.75] scale-105"
-            style={{ backgroundImage: 'url(/images/background/bg.png)' }}
-            aria-hidden="true"
-          ></div>
-          <div className="absolute inset-0 z-10 bg-noche-selva/35" aria-hidden="true"></div>
+        <section ref={heroRef} className="snap-section relative w-full flex flex-col items-center justify-center text-center text-white overflow-hidden">
 
           <div className="relative z-20 w-full max-w-3xl px-4 pt-28 pb-8 my-auto">
             <div className="rounded-2xl p-6 sm:p-10 backdrop-blur-md bg-blanco-puro/90 dark:bg-noche-selva/85 border border-carbon/10 dark:border-white/10 shadow-2xl text-center">
@@ -201,11 +199,7 @@ const HomePage: React.FC = () => {
         </section>
 
         {/* CONSERVACIÓN */}
-        <section className="snap-section w-full flex flex-col justify-center items-center text-center relative overflow-hidden bg-noche-selva">
-          <div className="absolute inset-0 z-0 overflow-hidden">
-            <img src="/images/background/bg2.jpg" alt="Un manto de vida" className="w-full h-full object-cover filter blur-[6px] saturate-90 brightness-[0.75] scale-105" />
-            <div className="absolute inset-0 bg-noche-selva/40"></div>
-          </div>
+        <section className="snap-section w-full flex flex-col justify-center items-center text-center relative overflow-hidden">
           <div className="w-full max-w-6xl relative z-10 pt-28 pb-10 px-4 sm:px-6 my-auto max-h-[calc(100vh-2rem)] overflow-y-auto">
             <div className="rounded-2xl p-6 sm:p-8 backdrop-blur-md bg-blanco-puro/90 dark:bg-noche-selva/85 border border-carbon/10 dark:border-white/10 shadow-2xl">
               <div className="text-center mb-6">
@@ -240,11 +234,7 @@ const HomePage: React.FC = () => {
         </section>
 
         {/* DESARROLLO COMUNITARIO */}
-        <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden bg-noche-selva">
-          <div className="absolute inset-0 z-0 overflow-hidden">
-            <img src="/images/background/bg3.jpg" alt="Centinelas de la vida amazónica" className="w-full h-full object-cover filter blur-[6px] saturate-90 brightness-[0.75] scale-105" />
-            <div className="absolute inset-0 bg-noche-selva/40"></div>
-          </div>
+        <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden">
           <div className="w-full max-w-6xl relative z-10 pt-28 pb-10 px-4 sm:px-6 my-auto max-h-[calc(100vh-2rem)] overflow-y-auto">
             <div className="rounded-2xl p-6 sm:p-8 backdrop-blur-md bg-blanco-puro/90 dark:bg-noche-selva/85 border border-carbon/10 dark:border-white/10 shadow-2xl">
               <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
@@ -284,11 +274,7 @@ const HomePage: React.FC = () => {
         </section>
 
         {/* DEMOCRATIZAR CONOCIMIENTO */}
-        <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden bg-noche-selva">
-          <div className="absolute inset-0 z-0 overflow-hidden">
-            <img src="/images/background/bg11.jpg" alt="Datos para preservar" className="w-full h-full object-cover filter blur-[6px] saturate-90 brightness-[0.75] scale-105" />
-            <div className="absolute inset-0 bg-noche-selva/40"></div>
-          </div>
+        <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden">
           <div className="w-full max-w-6xl relative z-10 pt-28 pb-10 px-4 sm:px-6 my-auto max-h-[calc(100vh-2rem)] overflow-y-auto">
             <div className="rounded-2xl p-6 sm:p-8 backdrop-blur-md bg-blanco-puro/90 dark:bg-noche-selva/85 border border-carbon/10 dark:border-white/10 shadow-2xl text-center">
               <div className="text-center mb-6">
@@ -320,11 +306,7 @@ const HomePage: React.FC = () => {
         </section>
 
         {/* Act V: Proyectos que Transforman */}
-        <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden bg-noche-selva">
-          <div className="absolute inset-0 z-0 overflow-hidden">
-            <img src="/images/background/bg4.jpg?v=2" alt="Proyectos que transforman" className="w-full h-full object-cover filter blur-[6px] saturate-90 brightness-[0.75] scale-105"/>
-            <div className="absolute inset-0 bg-noche-selva/40"></div>
-          </div>
+        <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden">
           <div className="w-full max-w-6xl text-center relative z-10 pt-28 pb-10 px-4 sm:px-6 my-auto max-h-[calc(100vh-2rem)] overflow-y-auto">
             <div className="bg-blanco-puro/90 dark:bg-noche-selva/85 backdrop-blur-md rounded-2xl shadow-2xl p-6 md:p-8 border border-carbon/10 dark:border-white/10">
               <div className="text-center mb-6">
@@ -346,7 +328,7 @@ const HomePage: React.FC = () => {
         {/* Act VI: Únete a la Causa */}
         <section className="snap-section w-full flex flex-col justify-center items-center relative overflow-hidden bg-noche-selva">
           <div className="absolute inset-0 z-0 overflow-hidden">
-            <img src="/images/background/bg5.jpg?v=2" alt="Únete a la causa" className="w-full h-full object-cover filter blur-[6px] saturate-90 brightness-[0.75] scale-105" />
+            <img src="/images/background/bg5.jpg?v=2" alt="Únete a la causa" className="w-full h-full object-cover filter blur-[8.5px] saturate-90 brightness-[0.75] scale-105" />
             <div className="absolute inset-0 bg-noche-selva/40"></div>
           </div>
           <div className="w-full max-w-4xl text-center relative z-10 pt-28 pb-10 px-4 sm:px-6 my-auto">

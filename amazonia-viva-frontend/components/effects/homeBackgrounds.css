@@ -1,0 +1,4 @@
+.home-backgrounds { position: absolute; inset: 0 0 auto; height: 500vh; pointer-events: none; }
+.home-backgrounds__sticky { position: sticky; top: 0; height: 100vh; overflow: hidden; background: #312f2a; }
+.home-backgrounds__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: center; filter: blur(calc(8.5px + var(--motion-blur, 0px))) saturate(.9) brightness(.75); will-change: transform, opacity; }
+.home-backgrounds__overlay { position: absolute; inset: 0; background: rgba(49, 47, 42, .28); }

@@ -1,0 +1,40 @@
+.falling-leaves {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.falling-leaf {
+  position: absolute;
+  top: -55px;
+  animation: leaf-fall calc(var(--fall-duration) + 4s) linear forwards;
+  will-change: transform, opacity;
+}
+
+.falling-leaf__shape {
+  display: block;
+  animation: leaf-sway 2.8s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+.falling-leaf svg { display: block; width: 100%; height: auto; }
+
+@keyframes leaf-fall {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+  4% { opacity: .85; }
+  68% { transform: translate3d(var(--leaf-drift), calc(100vh + 35px), 0) rotate(var(--leaf-rotation)); opacity: .85; }
+  72% { transform: translate3d(var(--leaf-drift), calc(100vh + 30px), 0) rotate(var(--leaf-rotation)); }
+  76%, 92% { transform: translate3d(var(--leaf-drift), calc(100vh + 35px), 0) rotate(var(--leaf-rotation)); opacity: .85; }
+  100% { transform: translate3d(var(--leaf-drift), calc(100vh + 35px), 0) rotate(var(--leaf-rotation)); opacity: 0; }
+}
+
+@keyframes leaf-sway {
+  from { transform: rotate(-24deg); }
+  to { transform: rotate(24deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .falling-leaves { display: none; }
+}

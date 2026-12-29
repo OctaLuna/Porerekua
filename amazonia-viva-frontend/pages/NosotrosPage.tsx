@@ -146,7 +146,7 @@ const NosotrosPage: React.FC = () => {
        <div ref={scrollContainerRef} className="snap-container">
          <section ref={firstSectionRef} className="snap-section relative w-full flex flex-col justify-center items-center text-center text-beige-arena pt-32 pb-10 px-4 sm:px-6 lg:px-8 overflow-hidden bg-noche-selva">
            <div
-             className="absolute inset-0 z-0 bg-cover bg-center filter blur-[6px] saturate-90 brightness-[0.75] scale-105"
+             className="absolute inset-0 z-0 bg-cover bg-center filter blur-[8.5px] saturate-90 brightness-[0.75] scale-105"
              style={{ backgroundImage: 'url(/images/background/bg11.jpg)' }}
              aria-hidden="true"
            ></div>
@@ -193,7 +193,7 @@ const NosotrosPage: React.FC = () => {
           className="snap-section relative w-full flex flex-col justify-center items-center text-center text-beige-arena pt-32 pb-10 px-4 sm:px-6 lg:px-8 overflow-hidden bg-noche-selva"
         >
           <div
-            className="absolute inset-0 z-0 bg-cover bg-center filter blur-[6px] saturate-90 brightness-[0.75] scale-105"
+            className="absolute inset-0 z-0 bg-cover bg-center filter blur-[8.5px] saturate-90 brightness-[0.75] scale-105"
             style={{ backgroundImage: 'url(/images/background/bg4.jpg)' }}
             aria-hidden="true"
           />
@@ -231,7 +231,7 @@ const NosotrosPage: React.FC = () => {
 
         <section className="snap-section relative w-full flex items-center justify-center px-4 sm:px-6 lg:px-8 overflow-hidden pt-32 pb-10 bg-noche-selva">
           <div
-            className="absolute inset-0 z-0 bg-cover bg-center filter blur-[6px] saturate-90 brightness-[0.75] scale-105"
+            className="absolute inset-0 z-0 bg-cover bg-center filter blur-[8.5px] saturate-90 brightness-[0.75] scale-105"
             style={{ backgroundImage: 'url(/images/background/bg3.jpg)' }}
             aria-hidden="true"
           ></div>

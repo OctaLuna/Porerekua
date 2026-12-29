@@ -146,7 +146,7 @@ const DataPage: React.FC = () => {
   return (
     <div className="relative min-h-screen overflow-hidden">
       <div
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat filter blur-[6px] saturate-90 brightness-[0.75] scale-105"
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat filter blur-[8.5px] saturate-90 brightness-[0.75] scale-105"
         style={{ backgroundImage: 'url(/images/background/bgDat.jpg)' }}
         aria-hidden="true"
       />
